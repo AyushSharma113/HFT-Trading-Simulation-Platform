@@ -1,8 +1,11 @@
 import React from 'react'
+import Orderbook from '../components/Orderbook/Orderbook'
 
 const Dashboard = () => {
   return (
-    <div>Dashboard</div>
+    <div>
+      <Orderbook />
+    </div>
   )
 }
 
